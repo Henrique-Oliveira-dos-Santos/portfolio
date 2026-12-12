@@ -1,19 +1,23 @@
 (() => {
+  document.documentElement.classList.add("js");
   const toggle = document.querySelector(".menu-toggle");
   const nav = document.querySelector("#main-nav");
   if (!toggle || !nav) return;
 
-  const closeMenu = () => {
+  const closeMenu = (returnFocus = false) => {
     toggle.setAttribute("aria-expanded", "false");
-    toggle.querySelector(".menu-icon").textContent = "+";
+    const icon = toggle.querySelector(".menu-icon");
+    if (icon) icon.textContent = "+";
     nav.classList.remove("is-open");
+    if (returnFocus) toggle.focus();
   };
 
   toggle.addEventListener("click", () => {
-    const expanded = toggle.getAttribute("aria-expanded") === "true";
-    toggle.setAttribute("aria-expanded", String(!expanded));
-    toggle.querySelector(".menu-icon").textContent = expanded ? "+" : "−";
-    nav.classList.toggle("is-open", !expanded);
+    const isOpen = toggle.getAttribute("aria-expanded") === "true";
+    toggle.setAttribute("aria-expanded", String(!isOpen));
+    const icon = toggle.querySelector(".menu-icon");
+    if (icon) icon.textContent = isOpen ? "+" : "−";
+    nav.classList.toggle("is-open", !isOpen);
   });
 
   nav.addEventListener("click", (event) => {
@@ -21,13 +25,12 @@
   });
 
   document.addEventListener("keydown", (event) => {
-    if (event.key === "Escape") {
-      closeMenu();
-      toggle.focus();
+    if (event.key === "Escape" && nav.classList.contains("is-open")) {
+      closeMenu(true);
     }
   });
 
   window.addEventListener("resize", () => {
-    if (window.matchMedia("(min-width: 761px)").matches) closeMenu();
+    if (window.matchMedia("(min-width: 801px)").matches) closeMenu();
   });
 })();

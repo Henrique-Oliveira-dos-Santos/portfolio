@@ -1,73 +1,124 @@
-# Henrique Oliveira — Portfólio
+<div align="center">
 
-Portfólio pessoal de **Henrique Oliveira dos Santos**, desenvolvedor de software independente. O site reúne projetos, tecnologias em uso, experimentos e canais de contato.
+# HENRIQUE OLIVEIRA
 
-## Identidade
+**Desenvolvedor independente · Portfólio de software**
 
-A direção visual combina minimalismo editorial, referências discretas à impressão/fanzine e uma paleta de preto, off-white, cinza concreto, vermelho queimado e verde-musgo. A referência Boom Bap é exclusivamente estética: o site é sobre desenvolvimento de software.
+[**ABRIR PORTFÓLIO ↗**](https://henrique-oliveira-dos-santos.github.io/portfolio/)
 
-## Recursos
+*Projetos, ferramentas e experimentos feitos com código, curiosidade e intenção.*
 
-- Apresentação e navegação por seções.
-- Projetos com links para repositórios e demonstração.
-- Seções sobre, tecnologias e laboratório.
-- Contato por GitHub, Instagram e WhatsApp.
-- Navegação mobile com botão acessível e suporte a Escape.
-- Layout responsivo, foco visível e respeito a `prefers-reduced-motion`.
-- Metadados básicos para mecanismos de busca e compartilhamento.
+</div>
+
+---
+
+## Sobre
+
+Sou **Henrique Oliveira dos Santos**. Aprendo programação construindo projetos e explorando como as ferramentas funcionam por dentro.
+
+Este repositório contém meu portfólio pessoal: uma página estática que apresenta alguns projetos, tecnologias presentes no meu trabalho e canais de contato. A direção visual mistura design editorial, impressão independente e referências discretas à estética Boom Bap underground — sem tirar o foco do desenvolvimento de software.
+
+## Prévia
+
+A versão publicada está disponível em:
+
+**https://henrique-oliveira-dos-santos.github.io/portfolio/**
+
+> A captura de tela real do redesign será adicionada após a validação visual da versão publicada. Não uso mockup como se fosse screenshot do site.
+
+## Projetos em destaque
+
+### 01 — J.A.R.V.I.S.
+
+Assistente pessoal com IA conectado ao WhatsApp. Aplicação local com automação, ferramentas de conversa e persistência em SQLite.
+
+**Tecnologias verificadas no README:** Node.js 22.13+, JavaScript ES Modules, Baileys, SQLite e integração com FreeLLMAPI. A integração com WhatsApp usa biblioteca não oficial e depende de serviços e ferramentas externas.
+
+[**Ver repositório J.A.R.V.I.S. ↗**](https://github.com/Henrique-Oliveira-dos-Santos/J.A.R.V.I.S)
+
+### 02 — RAWBEAT
+
+Player musical para Android focado em biblioteca local, playlists, reprodução em segundo plano e organização da coleção. O backup preserva metadados e referências sem copiar os arquivos de áudio.
+
+**Versão identificada no README consultado:** 0.6.11.
+
+**Tecnologias verificadas:** Kotlin, Jetpack Compose, AndroidX Media3 / ExoPlayer, MediaSessionService, Room, DataStore e Gradle.
+
+[**Ver repositório RAWBEAT ↗**](https://github.com/Henrique-Oliveira-dos-Santos/RAWBEAT)
+
+### 03 — PIXEL2ASCII
+
+Ferramenta de terminal que converte imagens, GIFs e vídeos em arte ASCII, com prévias animadas, modos de cor e opções de aceleração nativa.
+
+**Versão identificada no README consultado:** 1.2.0.
+
+**Tecnologias verificadas:** Python, Cython / C, OpenCV / C++, NumPy, Pillow e FFmpeg / FFprobe.
+
+[**Ver repositório PIXEL2ASCII ↗**](https://github.com/Henrique-Oliveira-dos-Santos/PIXEL2ASCII)
+
+### 04 — NineCast
+
+Projeto web relacionado a uma plataforma multimídia. A descrição permanece intencionalmente ampla enquanto os detalhes técnicos públicos são confirmados.
+
+[**Visitar NineCast ↗**](https://ninecast.netlify.app)
 
 ## Tecnologias
 
-- HTML5 semântico
-- CSS3 (layout responsivo, custom properties e media queries)
-- JavaScript nativo
-- Google Fonts: Archivo e IBM Plex Mono
+Lista baseada nos READMEs e arquivos de configuração consultados dos projetos em destaque e deste próprio portfólio. Não representa níveis de proficiência.
 
-Não há backend: o conteúdo é estático e os contatos direcionam para serviços externos. Não há banco de dados, autenticação ou formulário que colete dados.
+- **Web e automação:** HTML5, CSS3, JavaScript, Node.js, Baileys.
+- **Android:** Kotlin, Jetpack Compose, AndroidX Media3, Room, DataStore, Gradle.
+- **Processamento de mídia:** Python, Cython, C/C++, OpenCV, NumPy, Pillow, FFmpeg.
+- **Dados e versionamento:** SQLite, Git e GitHub.
 
-## Estrutura
+## Estrutura do repositório
 
 ```text
-.
+portfolio/
 ├── index.html
 ├── assets/
+│   ├── images/
+│   │   └── favicon.svg
 │   ├── css/
 │   │   └── style.css
-│   └── js/
-│       └── main.js
+│   ├── js/
+│   │   └── main.js
+│   └── images/
+│       └── favicon.svg
 ├── .gitignore
+├── SECURITY.md
 └── README.md
 ```
 
-## Requisitos
+## Executar localmente
 
-- Navegador moderno.
-- Git (opcional, para clonar).
-- Um servidor HTTP local é recomendado para testar como hospedagem estática.
-
-## Instalação e execução
+O portfólio é estático: não precisa de backend, banco de dados, Node.js ou etapa de build. Basta ter Git e Python 3 para iniciar um servidor local simples.
 
 ### Windows (PowerShell)
+
+Pré-requisitos: [Git](https://git-scm.com/download/win) e [Python 3](https://www.python.org/downloads/).
 
 ```powershell
 git clone https://github.com/Henrique-Oliveira-dos-Santos/portfolio.git
 cd portfolio
-python -m http.server 8080
+py -m http.server 8080
 ```
 
-Abra http://localhost:8080.
-
-Se o comando `python` não estiver disponível, instale Python 3 ou use a extensão Live Server do VS Code.
+Abra http://localhost:8080 no navegador. Se `py` não estiver disponível, tente `python -m http.server 8080`.
 
 ### Linux
 
+Em Debian, Ubuntu e derivados:
+
 ```bash
+sudo apt update
+sudo apt install -y git python3
 git clone https://github.com/Henrique-Oliveira-dos-Santos/portfolio.git
 cd portfolio
 python3 -m http.server 8080
 ```
 
-Abra http://localhost:8080.
+Abra http://localhost:8080. Em outras distribuições, instale Git e Python 3 pelo gerenciador de pacotes correspondente.
 
 ### Termux (Android)
 
@@ -81,54 +132,74 @@ python -m http.server 8080
 
 Abra http://localhost:8080 no navegador do Android. Para encerrar o servidor, pressione `Ctrl+C` no Termux.
 
-## Build e publicação
+## Publicação — GitHub Pages
 
-Não existe etapa de build nem dependências npm. Os arquivos podem ser publicados diretamente como site estático.
-
-### GitHub Pages
+O projeto não exige build. Para publicar pela branch principal:
 
 1. Abra **Settings → Pages** no repositório.
-2. Em **Build and deployment**, escolha **Deploy from a branch**.
-3. Selecione a branch `main` e a pasta `/ (root)`.
-4. Salve e aguarde a publicação do GitHub Pages.
-5. Confirme a URL exibida em Settings → Pages e teste os caminhos e links.
+2. Em **Build and deployment**, selecione **Deploy from a branch**.
+3. Escolha a branch `main` e a pasta `/(root)`.
+4. Salve e aguarde o GitHub Pages concluir a publicação.
+5. Verifique a URL em Settings → Pages e teste a página e os recursos.
 
-A URL final só deve ser divulgada depois de aparecer como publicada nas configurações do GitHub Pages.
+URL pública esperada: [henrique-oliveira-dos-santos.github.io/portfolio](https://henrique-oliveira-dos-santos.github.io/portfolio/).
 
-## Testes e validação
+## Acessibilidade e experiência
 
-O projeto não possui suíte automatizada neste momento. Verificações manuais recomendadas antes de cada publicação:
+- HTML semântico e idioma definido como português brasileiro.
+- Link para pular diretamente ao conteúdo.
+- Navegação por teclado e foco visível.
+- Menu mobile com estado expandido anunciado e fechamento por Escape.
+- Layout fluido com CSS Grid, Flexbox e `clamp()`.
+- Respeito à preferência de movimento reduzido.
+- Imagens com texto alternativo, carregamento tardio e decodificação assíncrona.
 
-- Abrir a página em viewport mobile e desktop.
-- Testar menu com mouse, toque, teclado e tecla Escape.
-- Percorrer todos os links externos.
-- Verificar foco visível e navegação por teclado.
-- Conferir console do navegador e carregamento de fontes.
-- Testar com movimento reduzido ativado.
-- Verificar título, descrição e idioma no HTML.
+## Segurança e privacidade
 
-Não são declaradas notas Lighthouse ou resultados de scanners sem execução documentada.
+Consulte também a [política de segurança](SECURITY.md).
 
-## Segurança
-
-- Site estático, sem endpoints próprios, banco de dados, login ou segredos de aplicação.
+- Site estático, sem autenticação, formulário, API própria ou banco de dados.
+- Nenhuma chave privada ou token é necessário para executar o site.
 - Links externos abertos em nova aba usam `rel="noopener noreferrer"`.
-- O JavaScript não injeta conteúdo fornecido pelo usuário no DOM.
-- Não há formulário nem coleta local de dados.
-- Google Fonts é um recurso de terceiros; caso prefira não fazer requisições externas, hospede as fontes localmente e atualize o CSS.
-- GitHub Pages fornece HTTPS quando a publicação está ativa e a configuração do domínio está correta. Verifique o estado real em Settings → Pages.
-- Faça revisão de links e dependências externas antes de cada publicação.
+- O JavaScript não processa entradas externas nem injeta conteúdo fornecido por visitantes no DOM.
+- As imagens dos projetos são carregadas dos respectivos repositórios públicos no GitHub; fontes tipográficas são servidas pelo Google Fonts.
+- Não há licença de software definida neste repositório. A ausência de licença não concede permissões adicionais de reutilização.
+- A revisão estática do código não substitui uma auditoria dinâmica completa nem uma avaliação dos serviços de terceiros.
 
-## Conteúdo e precisão
+## Testes
 
-As descrições são resumidas e devem ser revisadas à medida que os repositórios evoluírem. A seção NineCast mantém descrição ampla para não atribuir funcionalidades não verificadas. A lista de tecnologias indica presença nos projetos, não nível de domínio.
+Este repositório ainda não contém uma suíte automatizada. Antes de publicar alterações, verifique manualmente:
+
+- Menu mobile, navegação por teclado e Escape.
+- Todos os links externos e âncoras internas.
+- Carregamento das imagens, fontes, CSS e JavaScript.
+- Layout em larguras de 320, 360, 390, 430, 768, 1024, 1280, 1366, 1440 e 1920 px.
+- Ausência de rolagem horizontal e conteúdo cortado.
+- Console do navegador e preferência por movimento reduzido.
+
+Não são publicadas notas Lighthouse, resultados de scanners ou aprovação de segurança sem medição correspondente.
+
+## Contribuição
+
+Sugestões e correções são bem-vindas. Para propor uma mudança:
+
+1. Abra uma [Issue](https://github.com/Henrique-Oliveira-dos-Santos/portfolio/issues) descrevendo a ideia ou o problema.
+2. Para contribuir com código, faça um fork e crie uma branch específica.
+3. Mantenha o escopo da alteração claro e evite adicionar dependências sem necessidade.
+4. Envie um Pull Request com resumo e passos de validação.
 
 ## Contato
 
-- GitHub: https://github.com/Henrique-Oliveira-dos-Santos
-- Instagram: https://www.instagram.com/henriq_ycler
-- WhatsApp: https://wa.me/558387627361
+- **GitHub:** [Henrique-Oliveira-dos-Santos](https://github.com/Henrique-Oliveira-dos-Santos)
+- **Instagram:** [@henriq_ycler](https://www.instagram.com/henriq_ycler)
+- **WhatsApp:** [Falar comigo](https://wa.me/558387627361)
 
-## Licença
+---
 
-Nenhuma licença de código foi definida neste repositório. Não presuma permissão de redistribuição ou reutilização até que uma licença seja escolhida e adicionada.
+<div align="center">
+
+**HENRIQUE OLIVEIRA DOS SANTOS**
+
+*Desenvolvimento independente · Brasil*
+
+</div>

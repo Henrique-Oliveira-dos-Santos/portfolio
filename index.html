@@ -3,69 +3,188 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0e0e0c">
-  <meta name="description" content="Portfólio de Henrique Oliveira dos Santos, desenvolvedor de software independente. Projetos web, Android, automação e ferramentas.">
+  <meta name="theme-color" content="#171714">
+  <meta name="description" content="Henrique Oliveira — desenvolvedor independente. Projetos de software, aplicações Android, ferramentas e experimentos.">
+  <meta name="author" content="Henrique Oliveira dos Santos">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://raw.githubusercontent.com; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Henrique Oliveira — Desenvolvedor de Software">
-  <meta property="og:description" content="Projetos, experimentos e ferramentas desenvolvidos por Henrique Oliveira dos Santos.">
-  <title>Henrique Oliveira — Desenvolvedor de Software</title>
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Henrique Oliveira — Desenvolvedor independente">
+  <meta property="og:description" content="Projetos, ferramentas e experimentos feitos com código, curiosidade e intenção.">
+  <meta property="og:url" content="https://henrique-oliveira-dos-santos.github.io/portfolio/">
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;500;600;700;800;900&family=Barlow+Condensed:wght@600;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/style.css">
   <script src="assets/js/main.js" defer></script>
+  <title>Henrique Oliveira — Desenvolvedor independente</title>
 </head>
 <body>
   <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
-  <header class="site-header">
-    <a class="wordmark" href="#inicio" aria-label="Henrique Oliveira, início">HOS<span>.</span></a>
+  <div class="page-grain" aria-hidden="true"></div>
+  <header class="masthead">
+    <a class="brand" href="#inicio" aria-label="Henrique Oliveira — início">H<span>O</span>S<span class="brand-dot">.</span></a>
+    <p class="masthead-note">PORTFÓLIO INDEPENDENTE<br><span>CAMPINA GRANDE · BRASIL</span></p>
     <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">
       <span class="menu-label">MENU</span><span class="menu-icon" aria-hidden="true">+</span>
     </button>
     <nav class="main-nav" id="main-nav" aria-label="Navegação principal">
-      <a href="#projetos">Projetos</a><a href="#sobre">Sobre</a><a href="#laboratorio">Laboratório</a><a href="#contato">Contato</a>
+      <a href="#projetos"><span>01</span> Projetos</a>
+      <a href="#sobre"><span>02</span> Sobre</a>
+      <a href="#stack"><span>03</span> Ferramentas</a>
+      <a href="#contato"><span>04</span> Contato</a>
     </nav>
   </header>
+
   <main id="conteudo">
-    <section class="hero section-wrap" id="inicio" aria-labelledby="hero-title">
-      <div class="eyebrow"><span class="eyebrow-mark"></span> Portfólio independente <span>—</span> 2026</div>
-      <div class="hero-grid">
-        <div>
-          <h1 id="hero-title">Código com<br><span>intenção.</span></h1>
-          <p class="hero-copy">Desenvolvo aplicações, sistemas e ferramentas. Gosto de entender como as coisas funcionam — e de construir soluções que possam ser usadas de verdade.</p>
-          <div class="hero-actions"><a class="text-link" href="#projetos">Ver projetos <span aria-hidden="true">↓</span></a><a class="text-link" href="https://github.com/Henrique-Oliveira-dos-Santos" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a></div>
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <div class="hero-topline"><span>DESENVOLVIMENTO DE SOFTWARE</span><span>EDIÇÃO Nº 001 / 2026</span></div>
+      <div class="hero-layout">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="red-square"></span> DESENVOLVEDOR INDEPENDENTE</p>
+          <h1 id="hero-title">HENRIQUE<br><span>OLIVEIRA</span><i>.</i></h1>
+          <div class="hero-bottom">
+            <p>Eu estudo construindo: aplicações, sistemas e ferramentas que saem da ideia e viram código de verdade.</p>
+            <div class="hero-ctas">
+              <a class="button button-light" href="#projetos">Explorar projetos <span aria-hidden="true">↘</span></a>
+              <a class="button button-outline" href="#contato">Entrar em contato <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
         </div>
-        <aside class="hero-note" aria-label="Áreas de desenvolvimento"><span>Independente / Brasil</span><span>Web · Android</span><span>Automação · Ferramentas</span><span class="note-index">PB — BR</span></aside>
+        <aside class="hero-art" aria-label="Composição gráfica editorial">
+          <div class="art-paper">
+            <span class="art-index">H.O.S / 001</span>
+            <div class="art-letters" aria-hidden="true">DEV<br><span>LAB</span></div>
+            <div class="art-cross" aria-hidden="true">+</div>
+            <div class="art-caption">IDEIAS EM<br>ESTADO DE CÓDIGO</div>
+            <div class="art-red-strip">INDEPENDENTE · 2026</div>
+          </div>
+          <span class="art-side-note">PROCESSO / TESTE / ITERAÇÃO</span>
+        </aside>
       </div>
-      <div class="hero-bottom"><span>DESENVOLVIMENTO DE SOFTWARE</span><span>01 — 05</span></div>
+      <div class="hero-foot"><span>HTML · SOFTWARE · ANDROID · AUTOMAÇÃO</span><span>PB — BR</span></div>
     </section>
-    <section class="projects section-wrap" id="projetos" aria-labelledby="projects-title">
-      <div class="section-kicker">01 / Projetos</div>
-      <div class="section-heading"><h2 id="projects-title">Trabalho em<br>construção<span class="red-dot">.</span></h2><p>Projetos que representam problemas, ideias e tecnologias que venho explorando.</p></div>
-      <div class="project-list">
-        <article class="project-row"><span class="project-number">01</span><div class="project-main"><h3>J.A.R.V.I.S.</h3><p>Assistente e automação para WhatsApp, desenvolvido com JavaScript e Node.js, com integração a provedores de IA e execução local.</p><ul class="tags"><li>JavaScript</li><li>Node.js</li><li>WhatsApp</li></ul></div><a class="project-link" href="https://github.com/Henrique-Oliveira-dos-Santos/J.A.R.V.I.S" target="_blank" rel="noopener noreferrer" aria-label="Ver repositório J.A.R.V.I.S">Repositório <span>↗</span></a></article>
-        <article class="project-row"><span class="project-number">02</span><div class="project-main"><h3>RAWBEAT</h3><p>Aplicativo Android para reprodução e organização de músicas, desenvolvido com Kotlin e Jetpack Compose.</p><ul class="tags"><li>Kotlin</li><li>Jetpack Compose</li><li>Android</li></ul></div><a class="project-link" href="https://github.com/Henrique-Oliveira-dos-Santos/RAWBEAT" target="_blank" rel="noopener noreferrer" aria-label="Ver repositório RAWBEAT">Repositório <span>↗</span></a></article>
-        <article class="project-row"><span class="project-number">03</span><div class="project-main"><h3>PIXEL2ASCII</h3><p>Ferramenta para converter imagens e mídias em arte ASCII, explorando processamento de imagem e desempenho.</p><ul class="tags"><li>Python</li><li>C++</li><li>Cython</li><li>OpenCV</li></ul></div><a class="project-link" href="https://github.com/Henrique-Oliveira-dos-Santos/PIXEL2ASCII" target="_blank" rel="noopener noreferrer" aria-label="Ver repositório PIXEL2ASCII">Repositório <span>↗</span></a></article>
-        <article class="project-row"><span class="project-number">04</span><div class="project-main"><h3>NineCast</h3><p>Projeto relacionado a uma plataforma multimídia, com presença web pública.</p><ul class="tags"><li>Web</li><li>Projeto multimídia</li></ul></div><a class="project-link" href="https://ninecast.netlify.app" target="_blank" rel="noopener noreferrer" aria-label="Abrir site NineCast">Abrir site <span>↗</span></a></article>
+
+    <section class="projects section-pad" id="projetos" aria-labelledby="projects-title">
+      <div class="section-top"><span class="section-number">01 / PROJETOS SELECIONADOS</span><span class="section-aside">CÓDIGO, IDEIA E EXECUÇÃO</span></div>
+      <div class="section-intro">
+        <h2 id="projects-title">FEITO.<br><em>TESTADO.</em><br>EM EVOLUÇÃO<span class="period">.</span></h2>
+        <p>Quatro projetos que mostram diferentes frentes do que venho estudando e desenvolvendo — do Android ao terminal.</p>
       </div>
-      <p class="section-footnote">Os projetos são apresentados conforme as informações disponíveis. Tecnologias e funcionalidades específicas devem ser conferidas nos respectivos repositórios.</p>
+
+      <div class="project-grid">
+        <article class="project project-jarvis">
+          <div class="project-visual visual-dark">
+            <span class="visual-label">01 / ASSISTENTE</span>
+            <img src="https://raw.githubusercontent.com/Henrique-Oliveira-dos-Santos/J.A.R.V.I.S/main/assets/jarvis-brand.svg" alt="Identidade visual do projeto J.A.R.V.I.S." loading="lazy" decoding="async">
+            <span class="visual-foot">WHATSAPP AUTOMATION</span>
+          </div>
+          <div class="project-meta"><span>01 — NODE.JS / IA</span><span>PROJETO DE SOFTWARE</span></div>
+          <h3>J.A.R.V.I.S.</h3>
+          <p>Assistente pessoal com IA conectado ao WhatsApp. Reúne conversa, automação e ferramentas em uma aplicação local, com dados persistidos em SQLite.</p>
+          <ul class="project-tags"><li>JavaScript</li><li>Node.js</li><li>Baileys</li><li>SQLite</li></ul>
+          <a class="project-link" href="https://github.com/Henrique-Oliveira-dos-Santos/J.A.R.V.I.S" target="_blank" rel="noopener noreferrer">Explorar repositório <span aria-hidden="true">↗</span></a>
+        </article>
+
+        <article class="project project-rawbeat">
+          <div class="project-visual visual-paper">
+            <span class="visual-label">02 / ANDROID PLAYER</span>
+            <img src="https://raw.githubusercontent.com/Henrique-Oliveira-dos-Santos/RAWBEAT/main/assets/rawbeat-cover.svg" alt="Capa oficial do aplicativo RAWBEAT" loading="lazy" decoding="async">
+            <span class="visual-foot">LOCAL MUSIC LIBRARY</span>
+          </div>
+          <div class="project-meta"><span>02 — KOTLIN / ANDROID</span><span>VERSÃO 0.6.11</span></div>
+          <h3>RAWBEAT</h3>
+          <p>Player musical para Android com biblioteca local, playlists, fila de reprodução e controles em segundo plano. O backup preserva a organização sem duplicar os arquivos de áudio.</p>
+          <ul class="project-tags"><li>Kotlin</li><li>Jetpack Compose</li><li>Media3</li><li>Room</li></ul>
+          <a class="project-link" href="https://github.com/Henrique-Oliveira-dos-Santos/RAWBEAT" target="_blank" rel="noopener noreferrer">Explorar repositório <span aria-hidden="true">↗</span></a>
+        </article>
+
+        <article class="project project-pixel">
+          <div class="project-visual visual-pixel" aria-label="Composição tipográfica inspirada em arte ASCII">
+            <span class="visual-label">03 / PROCESSAMENTO DE MÍDIA</span>
+            <pre aria-hidden="true">.:::::::--==++**
+::--==++**##%%@@
+--==++**##%%@@%%
+==++**##%%@@%%##
+++**##%%@@%%##**
+**##%%@@%%##**++
+##%%@@%%##**++==
+%%@@%%##**++==--</pre>
+            <span class="visual-foot">PIXELS → CHARACTERS</span>
+          </div>
+          <div class="project-meta"><span>03 — PYTHON / C++</span><span>FERRAMENTA DE TERMINAL</span></div>
+          <h3>PIXEL2ASCII</h3>
+          <p>Ferramenta de terminal que converte imagens, GIFs e vídeos em arte ASCII. Inclui prévias animadas e caminhos opcionais de aceleração nativa.</p>
+          <ul class="project-tags"><li>Python</li><li>Cython / C</li><li>OpenCV / C++</li><li>NumPy</li></ul>
+          <a class="project-link" href="https://github.com/Henrique-Oliveira-dos-Santos/PIXEL2ASCII" target="_blank" rel="noopener noreferrer">Explorar repositório <span aria-hidden="true">↗</span></a>
+        </article>
+
+        <article class="project project-ninecast">
+          <div class="project-visual visual-nine">
+            <span class="visual-label">04 / WEB PROJECT</span>
+            <div class="nine-mark" aria-hidden="true"><span>N</span><b>9</b></div>
+            <div class="nine-lines" aria-hidden="true"><i></i><i></i><i></i></div>
+            <span class="visual-foot">NINECAST / MULTIMÍDIA</span>
+          </div>
+          <div class="project-meta"><span>04 — WEB</span><span>PLATAFORMA MULTIMÍDIA</span></div>
+          <h3>NINECAST</h3>
+          <p>Projeto web ligado a uma plataforma multimídia. A apresentação fica intencionalmente objetiva enquanto os detalhes técnicos públicos são conferidos.</p>
+          <ul class="project-tags"><li>Web</li><li>Multimídia</li></ul>
+          <a class="project-link" href="https://ninecast.netlify.app" target="_blank" rel="noopener noreferrer">Visitar projeto <span aria-hidden="true">↗</span></a>
+        </article>
+      </div>
+      <p class="section-footnote">As descrições refletem os READMEs e materiais públicos consultados. Recursos e versões podem mudar conforme os projetos evoluem.</p>
     </section>
-    <section class="about section-wrap" id="sobre" aria-labelledby="about-title">
-      <div class="section-kicker">02 / Sobre</div><div class="about-grid"><h2 id="about-title">Aprender<br>fazendo<span class="red-dot">.</span></h2><div class="about-copy"><p>Sou desenvolvedor independente e estudo construindo. Trabalho em aplicações web, ferramentas, automações e projetos Android, experimentando tecnologias diferentes conforme cada problema pede.</p><p>Gosto de explorar o funcionamento das ferramentas, testar abordagens e melhorar o código a cada versão. Este portfólio reúne parte desse processo.</p><span class="margin-note">ENTENDER. TESTAR.<br>CONSTRUIR. REVISAR.</span></div></div>
+
+    <section class="about section-pad" id="sobre" aria-labelledby="about-title">
+      <div class="section-top"><span class="section-number">02 / SOBRE</span><span class="section-aside">APRENDER FAZENDO</span></div>
+      <div class="about-layout">
+        <h2 id="about-title">NÃO FICO<br>SÓ NA <span>IDEIA.</span></h2>
+        <div class="about-text">
+          <p class="about-lead">Sou Henrique Oliveira, desenvolvedor independente. Aprendo programação construindo projetos e entendendo o que acontece por trás de cada ferramenta.</p>
+          <p>Exploro desenvolvimento web, aplicações Android, automação e processamento de mídia. Cada projeto me leva a estudar uma tecnologia, resolver problemas e voltar ao código para melhorar o que já existe.</p>
+          <div class="about-note"><span class="note-mark">✳</span><span>ESTUDAR É PARTE DO PROCESSO.<br>CONSTRUIR TAMBÉM.</span></div>
+        </div>
+      </div>
     </section>
-    <section class="stack section-wrap" id="tecnologias" aria-labelledby="stack-title">
-      <div class="section-kicker">03 / Ferramentas</div><h2 id="stack-title">Tecnologias em uso<span class="red-dot">.</span></h2>
-      <div class="stack-grid"><div class="stack-group"><span>01 — WEB</span><p>JavaScript<br>Node.js<br>HTML5 / CSS3<br>APIs REST</p></div><div class="stack-group"><span>02 — APLICAÇÕES</span><p>Python<br>Kotlin<br>Jetpack Compose</p></div><div class="stack-group"><span>03 — DADOS & FLUXO</span><p>Firebase<br>SQLite<br>Git / GitHub</p></div></div>
-      <p class="section-footnote">Lista baseada nas tecnologias presentes ou relatadas nos projetos. Não representa níveis de proficiência.</p>
+
+    <section class="toolbox section-pad" id="stack" aria-labelledby="stack-title">
+      <div class="section-top"><span class="section-number">03 / FERRAMENTAS</span><span class="section-aside">TECNOLOGIAS PRESENTES NOS PROJETOS</span></div>
+      <h2 id="stack-title">MEU KIT<br>DE TRABALHO<span class="period">.</span></h2>
+      <div class="tool-columns">
+        <div class="tool-column"><span class="tool-index">01 / WEB & AUTOMAÇÃO</span><p>JavaScript<br>Node.js<br>HTML5 / CSS3<br>Baileys</p></div>
+        <div class="tool-column"><span class="tool-index">02 / ANDROID</span><p>Kotlin<br>Jetpack Compose<br>AndroidX Media3<br>Room · DataStore</p></div>
+        <div class="tool-column"><span class="tool-index">03 / MÍDIA & DADOS</span><p>Python<br>Cython · C / C++<br>OpenCV · NumPy<br>Pillow · FFmpeg<br>SQLite · Git</p></div>
+      </div>
+      <p class="section-footnote">Tecnologias identificadas nos projetos consultados. A lista não representa níveis de domínio ou certificações.</p>
     </section>
-    <section class="lab section-wrap" id="laboratorio" aria-labelledby="lab-title">
-      <div class="section-kicker">04 / Laboratório</div><div class="lab-grid"><h2 id="lab-title">Experimentos,<br>versões e ideias<span class="red-dot">.</span></h2><p>Um espaço para ferramentas menores, testes e projetos em desenvolvimento. Nem tudo aqui está finalizado — cada experimento tem seu próprio ritmo e seu estado será identificado com clareza.</p></div><div class="lab-stamp">EM<br>PROCESSO</div>
+
+    <section class="lab section-pad" id="laboratorio" aria-labelledby="lab-title">
+      <div class="section-top"><span class="section-number">04 / LABORATÓRIO</span><span class="section-aside">RASCUNHOS TAMBÉM FAZEM PARTE</span></div>
+      <div class="lab-layout">
+        <h2 id="lab-title">EM<br>PROCESSO<span class="period">.</span></h2>
+        <div><p>Nem toda ideia precisa aparecer como produto pronto. Esta área fica reservada para experimentos e ferramentas menores quando houver material público suficiente para mostrar.</p><span class="lab-caption">SEM DEMO FALSA. SEM PROJETO INVENTADO.</span></div>
+      </div>
     </section>
-    <section class="contact section-wrap" id="contato" aria-labelledby="contact-title">
-      <div class="section-kicker">05 / Contato</div><h2 id="contact-title">Vamos conversar<span class="red-dot">.</span></h2><p>Para trocar uma ideia sobre desenvolvimento, projetos ou colaboração:</p>
-      <div class="contact-links"><a class="whatsapp-link" href="https://wa.me/558387627361" target="_blank" rel="noopener noreferrer">Falar comigo pelo WhatsApp <span aria-hidden="true">↗</span></a><a href="https://www.instagram.com/henriq_ycler" target="_blank" rel="noopener noreferrer">Instagram <span>↗</span></a><a href="https://github.com/Henrique-Oliveira-dos-Santos" target="_blank" rel="noopener noreferrer">GitHub <span>↗</span></a></div>
+
+    <section class="contact section-pad" id="contato" aria-labelledby="contact-title">
+      <div class="section-top"><span class="section-number">05 / CONTATO</span><span class="section-aside">CANAL ABERTO</span></div>
+      <h2 id="contact-title">TEM UMA<br>IDEIA? <em>FALA.</em></h2>
+      <p>Para conversar sobre código, projetos ou possíveis colaborações:</p>
+      <div class="contact-row">
+        <a class="contact-whatsapp" href="https://wa.me/558387627361" target="_blank" rel="noopener noreferrer">Falar comigo pelo WhatsApp <span aria-hidden="true">↗</span></a>
+        <a href="https://github.com/Henrique-Oliveira-dos-Santos" target="_blank" rel="noopener noreferrer">GitHub <span>↗</span></a>
+        <a href="https://www.instagram.com/henriq_ycler" target="_blank" rel="noopener noreferrer">Instagram <span>↗</span></a>
+      </div>
     </section>
   </main>
-  <footer class="site-footer"><span>HENRIQUE OLIVEIRA DOS SANTOS</span><span>FEITO COM CÓDIGO E CURIOSIDADE.</span><a href="#inicio">VOLTAR AO TOPO ↑</a></footer>
+
+  <footer class="footer">
+    <a class="footer-brand" href="#inicio">HOS<span>.</span></a>
+    <span>HENRIQUE OLIVEIRA DOS SANTOS · DESENVOLVEDOR INDEPENDENTE</span>
+    <a href="#inicio">VOLTAR AO TOPO ↑</a>
+  </footer>
 </body>
 </html>
