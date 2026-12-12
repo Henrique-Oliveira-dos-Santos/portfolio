@@ -1,4 +1,5 @@
 (() => {
+  document.documentElement.classList.add("js");
   const toggle = document.querySelector(".menu-toggle");
   const nav = document.querySelector("#main-nav");
   if (!toggle || !nav) return;
