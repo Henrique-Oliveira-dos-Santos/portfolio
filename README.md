@@ -77,6 +77,8 @@ Lista baseada nos READMEs e arquivos de configuração consultados dos projetos 
 portfolio/
 ├── index.html
 ├── assets/
+│   ├── images/
+│   │   └── favicon.svg
 │   ├── css/
 │   │   └── style.css
 │   ├── js/
@@ -84,6 +86,7 @@ portfolio/
 │   └── images/
 │       └── favicon.svg
 ├── .gitignore
+├── SECURITY.md
 └── README.md
 ```
 
@@ -152,6 +155,8 @@ URL pública esperada: [henrique-oliveira-dos-santos.github.io/portfolio](https:
 - Imagens com texto alternativo, carregamento tardio e decodificação assíncrona.
 
 ## Segurança e privacidade
+
+Consulte também a [política de segurança](SECURITY.md).
 
 - Site estático, sem autenticação, formulário, API própria ou banco de dados.
 - Nenhuma chave privada ou token é necessário para executar o site.
